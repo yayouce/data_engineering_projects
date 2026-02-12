@@ -13,6 +13,7 @@ LOG_FILE="archiche.log"
 log(){
 	echo "[$(date '+%Y-%m-%d %H:%M:%S')] $1" | tee -a "$LOG_FILE"
 }
+#tee simply receives stdout from the pipe chain and reliably reproduces it
 
 log "demarage du script d'archivage"
 
